@@ -15,6 +15,7 @@ import { DepartamentosModule } from './modules/departamentos/departamentos.modul
 import { ConfiguracoesModule } from './modules/configuracoes/configuracoes.module';
 import { PerfilModule } from './modules/perfil/perfil.module';
 import { DashboardModule } from './modules/dashboard/dashboard.module';
+import { AutomationsModule } from './automations/automations.module';
 
 @Module({
   imports: [
@@ -30,6 +31,7 @@ import { DashboardModule } from './modules/dashboard/dashboard.module';
     ConfiguracoesModule,
     PerfilModule,
     DashboardModule,
+    AutomationsModule,
   ],
   providers: [
     {
